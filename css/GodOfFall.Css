@@ -1,0 +1,973 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+body{
+    background-color: #dee0e0;
+    width: 100vw;
+    height: 100vh;  
+}
+@font-face {
+    font-family:AvenirLightSans-serif;
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot");
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.svg#Avenir LT Pro 35 Light")format("svg");
+    /* ლაითი ვერსია */
+}
+@font-face {
+    font-family:"Avenir-LT-Std-85-Heavy";
+    src: url(../fonts/Avenir\ LT\ Std\ 85\ Heavy.otf) format(truetype);
+    /* ჰევი ვერსია */
+}
+
+
+/* //////////////////////////////////////////
+   პირველი დიდი ფოტო 
+////////////////////////////////////////// */
+
+
+
+
+/* ///////////////////////////////////
+        ორ ფოტოიანი რეკლამა
+/////////////////////////////////// */
+
+.ContainerForDoubleAd{
+    height:24.5vw; /* 40px */
+    width:95vw;
+    margin: auto;
+    display: flex;
+    gap: 2.07vw; /* 40px */
+    background-color: rgba(255, 255, 255, 0);
+    align-items: center;
+    justify-content: center;
+    margin-top:2.07vw; /* 40px */
+    margin-bottom:2.07vw; /* 40px */
+}
+.LeftSideAdsContainer{
+    height:24.5vw ; /* 470px  49.3vh  */
+    width: 46.5vw;
+    background-color: rgba(255, 0, 0, 0);
+    background-image:url(../pictures/DoubleAd2.jpg);
+    size: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+}
+.RightSideAdsContainer{
+    height: 24.5vw; /* 470px 49.3vh */
+    width: 46.5vw;
+    background-color: rgba(14, 240, 21, 0);
+    background-image:url(../pictures/DoubleAd1.jpg);
+    background-size: cover;
+    background-position: center;
+    size: 100%;
+    background-repeat: no-repeat;
+    display: flex;
+}
+
+/*////////////
+   ტექსტი
+///////////*/
+
+/*//////////
+  მარცხენა
+/////////*/
+
+.ContainerForTxtLeftAd{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25vw;/* 5px  */
+    margin-left: 3.6vw;/* 70px  */
+    margin-top: 3.6vw; /* 70px  */
+}
+
+.SmallTxtForDoubleAD{
+    font-size: 1.05vw; /* 20px  */
+    font-family:AvenirLightSans-serif;
+    color: white;    
+}
+.BigTxtForDoubleAd{
+    font-family:Avenir-LT-Std-85-Heavy;
+    font-size: 2.6vw; /* 50px  */
+    color: white;
+
+    
+}
+
+/*//////////
+  მარჯვენა
+/////////*/
+
+.ContainerForTxtRightAd{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25vw;/* 5px  */
+    margin-left: 4.4vw;/* 85px  */
+    margin-top: 3.6vw;/* 70px  */
+}
+
+.ButtonForBigAdLeft{
+    margin-top: 0.95vw; /* 18px */
+    width: 7.5vw;/* 145px */
+    height: 2.2vw;/* 42px 4.5vh */
+    border-radius: 1.2vw;/* 25px  */
+    border: 1px solid white;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    transition: background-color 0.4s;
+    cursor: pointer;
+}
+.ButtonForBigAdLeft:hover{
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+}
+/* ////////////////////////////// */
+.ButtonForBigAdRight{
+    margin-top: 0.95vw; /* 18px */
+    width: 7.5vw;/* 145px */
+    height: 2.2vw;/* 42px 4.5vh */
+    border-radius: 1.2vw;/* 25px  */
+    border: 1px solid white;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    transition: background-color 0.4s;
+    cursor: pointer;
+}
+.ButtonForBigAdRight:hover{
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+}
+
+
+
+
+/* /////////////////////////////////
+        თეთრი 4 სვგ
+//////////////////////////////// */
+
+.ContainerFor4svgs{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    align-items: center;
+    justify-content: center;
+    height: 13.05vw;/* 190px */
+    width: 95vw;
+    margin: auto;
+    margin-bottom: 2.07vw; /* 40px */
+    background-color: white;
+}
+
+.ScuterChan{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 13.05vw;/* 190px */
+    width:23.75vw;
+    background-color: rgba(255, 116, 116, 0);
+    font-size: 1.05vw; /* 20px  */
+    font-family:Avenir-LT-Std-85-Heavy;
+    gap: 1.57VW;
+}
+.BoxChen{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 13.05vw;/* 190px */
+    width:23.75vw;
+    background-color: rgba(255, 116, 116, 0);
+    font-size: 1.05vw; /* 20px  */
+    font-family:Avenir-LT-Std-85-Heavy;
+    gap: 0.75vw;/* 15px  */
+}
+.Procentew{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 13.05vw;/* 190px */
+    width:23.75vw;
+    background-color: rgba(255, 116, 116, 0);
+    font-size: 1.05vw; /* 20px  */
+    font-family:Avenir-LT-Std-85-Heavy;
+    gap: 1.05vw; /* 20px  */
+}
+.Timer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 13.05vw;/* 190px */
+    width:23.75vw;
+    background-color: rgba(173, 11, 11, 0);
+    font-size: 1.05vw; /* 20px  */
+    font-family:Avenir-LT-Std-85-Heavy;
+    gap: 1.05vw; /* 20px  */
+}
+
+.ScouterTxtContainer{
+    max-width: 5vw;/* 100px  */
+    margin-right: 1.05vw; /* 20px  */
+    margin-top: 0.5vw;/* 10px  */
+}
+.BoxTxt{
+    max-width: 10vw;/* 200px  */
+    margin-top: 0.5vw;/* 10px  */
+}
+.PercentageTxt{
+    max-width: 10vw;/* 200px  */
+   
+}
+.TimeTxt{
+    max-width: 7.5vw;/* 150px  */
+}
+
+.ScuterSVG{
+    width: 3vw;/* 56px  */
+    height:3vw;/* 41px  */
+    display: flex;
+    margin-top: 0.26vw; /* 5px  */
+}
+.BoxSVG{
+    width: 2.7vw;/* 52px  */
+    height:2.4vw;/* 46px  */
+    display: flex;
+    margin-top: 0.25vw;/* 5px  */
+    margin-left: 2.07vw; /* 40px */
+}
+.PercentageSVG{
+    width: 2.15vw;/* 42px  */
+    height:2.4vw;/* 46px  */
+    display: flex;
+    margin-top: 0.25vw;/* 5px  */
+    margin-left: 2.6vw; /* 50px */  
+}
+.TimeSVG{
+    width: 2.4vw;/* 47px  */
+    height:2.15vw;/* 42px  */
+    display: flex;
+    margin-left: 0.48vw; /* 8px  */
+}
+
+
+/* /////////////////////////////////////////
+      გრიდის ვერისია ბესტ სელერის 
+//////////////////////////////////////// */
+
+
+
+.BestSellersSection{
+    margin-top: 2.07vw; /* 40px */
+    margin-bottom: 2.07vw; /* 40px */
+    text-align: center;
+    position: relative;
+}
+
+.BestSellersTxt{
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 1.57VW;
+    font-family:Avenir-LT-Std-85-Heavy;
+
+}
+
+.ContainerForTheGridOfBestSeller{
+    margin-top: 2.07vw; /* 40px ეს არ მუშაობს დაჟე lol */
+    max-width: 95vw; /* ეს default ი იყო */
+    height: 36.5vw; /* 700px */
+    background-color: white;
+    text-align: center;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.ContainerForTheRowsOfCards{
+    display:grid;
+    grid-template-columns: repeat(6,1fr);
+    height: 15.593vw; /* 300px */
+    background-color: #d72d2d00;
+    justify-content:center;
+    align-items: center;
+    gap: 1.3vw;/* 25px  */
+    margin-bottom: 5.3vw; /* 300px */
+    
+    
+
+}
+
+.TheCardItself{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(212, 206, 206);
+    justify-content: center;
+    align-items: center;
+    width:13.13vw ;
+    height: 19.8vw;  /* 380px */
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* ///////////
+////////// */
+
+/* სურათები ბესტ სელერის */
+
+.DiveForSaleTag{
+    background-color: #D72D2D;
+    width: 3.065vw; /* 58px */
+    height:1.35vw ; /* 25px 2.7vh*/
+    border-radius: 0.75vw;/* 15px  */
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    /* აქ ვაღიარებ ზ ინდექსი არ ვიცი რა არის მას ვკითხავ  
+    ეს არის წიტელი sale თაგის */
+}
+
+.SaleForPictures{
+    font-size: 0.75vw; /* 14px */
+    font-family:AvenirLightSans-serif;
+    color: white;
+
+    /* ეს ტექტსის ზომმაა წითელი sale ის */
+
+}
+
+
+.ContainerForTheCardsImage{
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(255, 0, 0, 0);
+    height: 13vw; /* 250 px */
+    width: 13vw;/* 250 px */
+    overflow: hidden;
+    transition: 0.2s;
+    cursor: pointer;
+
+    /* როგორც წერია ქარდის სურათის კონტეინერია */
+    
+}
+
+
+.ZoomingEffectOnCards{
+    width:13vw; /* 100% */
+    
+    
+     transition: transform 0.3s ease;
+}
+
+.ZoomingEffectOnCards:hover{
+    transform: scale(1.1);
+}
+
+/* /////////
+//////// */
+
+/* ტექსტის ადგილი */
+
+.MainCardTxt{
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    justify-content: center;
+    margin-top:  0.80vw;/* 15px */
+    max-width: 10.4vw;/* 200px */
+    font-family:AvenirLightSans-serif;
+    background-color: rgba(255, 0, 0, 0);
+    font-size: 0.9vw;/* 17px */
+    
+    
+}
+
+
+.ContainerForTheCardsTxt{
+    height: 5.1vw;/* 100px */
+    width: 11.5vw;/* 220px */
+    background-color: rgba(255, 255, 0, 0);
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw; /* 17px */
+    text-align: left;
+
+    /* კონტეინერი ქარდის ტექტსის ანუ ის რაც ჩემს ქვემოთ არის */
+}
+.WithLine{
+    margin-top: 0.25vw; /* 5px */
+    display: inline-block;
+    text-decoration: line-through;
+    color: #751FFF;
+    font-family:AvenirLightSans-serif;
+    font-size: 1.05vw; /* 20px  */
+
+    /* მუქი იასამნის ფერი ტექტსი ხაზით $85იანი */
+}
+.WithoutLine{
+    margin-top: 0.25vw; /* 5px */
+    display: inline-block;
+    color: #751FFF;
+    font-family:AvenirLightSans-serif;
+    font-size: 1.05vw; /* 20px  */
+
+    /* მუქი იასამნის ფერი ტექტსი ხაზის გარაშე $70იანი */
+}
+
+.ViewAllButtonForBestSeller{
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 1.3vw;/* 25px  */
+   width: 13.79vw;/* 265px */
+    height: 2.6vw;/* 50px */
+    border: 2px solid #751FFF;
+    background-color: #751FFF;
+    text-align: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw; /* 17px */
+    color: #ffffff;
+    cursor: pointer;
+
+
+  /* best seller ის ღილაკი view all */
+}
+
+
+/*////////////////////////////////
+     დიდი რეკლამა 150$იანი 
+///////////////////////////////*/
+
+
+
+.DivForBigAdWithLeptopInIt{
+    display: flex;
+    width: 95vw;/* 17px */
+    height: 31.21vw;/* 600px 77.65vh */
+    overflow: hidden;
+    margin: auto;
+    margin-top: 0.5vw;/* 10px */
+    background-color: white;
+    position: relative;
+
+    /* მთავარი დიდი 2 დივის ლეპტოპის რეკლამიდან */
+}
+
+.ImageForBigAdNumber1{
+    background-image: url(../pictures/BIG\ APISHA\ OR\ SMTH\ 150$\ THING.png);
+    /* height: 740px;  ვინცაბაა არი იმუშავა*/
+     height: 38.55vw;/* 77.65vh 600px */
+    width:70vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: 0px -5.55vw;
+    position: relative;
+    zoom: 110%;
+
+    /* დიდი ლეპტოპის სურათი */
+}
+
+.CircleForBestPricesBigAd{
+    position: absolute;
+    width: 8.35vw;/* 160px */
+    height: 8.35vw;/* 160px */
+    border-radius: 95%;
+    background-color: #D72D2D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    rotate:20deg;
+    right: 27%;
+    top: 15%;
+
+    /* ეს არის თვითონ წითელი ბურთულა  */
+    
+}
+.Kawai{
+    max-width: 2.6vw; /* 50px */
+    font-size: 1.57VW; /* 30px */
+    font-family:Avenir-LT-Std-85-Heavy;
+    position: absolute;
+    left: 30%;
+    color: white;
+
+    /* best price ის ტქსტი წითელი ბურთი დიდი ლეპტოპის რეკლამაზე */
+}
+
+.Gigantomania{
+    display: flex;
+    flex-direction: column;
+    gap:0.5vw;/* 10px  */
+    font-size: 4.7vw;  /* 90px */
+    font-family:Avenir-LT-Std-85-Heavy;
+
+    /* 150$ */
+}
+.Anamaria{
+    font-size: 1.57VW;
+    font-family:Avenir-LT-Std-85-Heavy;
+    max-width: 15vw;/* 180px  */
+
+    /* ქვედა ტექტსტი 150$ ის მუქი */
+}
+.pubsika{
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+
+     /* ქვედა ტექტსტის ქვედა ტექსტი ვიწრო 150$*/
+}
+
+.WhiteLineForAd1{
+    rotate:360deg;
+    position:absolute;
+    right: -0.5%;
+    fill: white;
+
+    /* თეთრი გამყოფი ხაზი სვგ */
+}
+
+.DivForBigAd1Txt{
+    background-color: white;
+    width: 25vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.SoitsOntheLefSide{
+    display: flex;
+    flex-direction: column;
+}
+.ButtonForBigAd{
+    display: inline-block;
+    border-radius: 25px;
+    width: 8.5vw;/* 165px */
+    height: 2.6vw;/* 50px */
+    border: 2px solid #751FFF;
+    background-color: #751FFF;
+    text-align: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    color: #ffffff;
+    margin-top: 2.6vw; /* 50px */
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+.ButtonForBigAd:hover{
+background-color: #04aa6d00;
+color: #751FFF;
+}
+
+/* //////////////////////////////////////
+///////////////////////////////////// */
+
+/* დრონის რეკლამა დიდ აფიშაზე */
+
+
+
+
+.DroneDivForBigAd{
+    background-image: url(../pictures/DroneBigAD.avif);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95vw;
+    height: 31.3vw; /* 63 vh 600px  */
+    margin: auto;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: 0px 0px;
+    position: relative;
+    margin-bottom: 2.07vw; /* 40px */
+}
+.BigDroneAdsTxtOnTheLeftSide{
+    display: flex;
+}
+
+.DroneAdsSVGwhite{
+    rotate:180deg;
+    position:absolute;
+    left: 25.5vw;
+    fill: white;
+
+}
+
+/* ///////
+//////// */
+
+/* დრონის რეკლამის ტექსტები */
+
+.BigDroneAdsTxtOnTheLeftSide{
+   background-color: white;
+   width: 26vw;
+   height: 100vw; /* 620px 70vh*/
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   overflow-y: hidden;
+}
+
+.ActualTextContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.80vw;/* 15px */
+    margin-left: 2.07vw; /* 40px */
+}
+
+.SpecialCHILD{
+    text-align: center;
+    background-color: #ca2323;
+    height: 1.6vw; /* 24px  */
+    width: 8.5vw; /* 156px  */
+    color: white;
+    font-size: 1.05vw; /* 20px  */
+    font-family:AvenirLightSans-serif; 
+}
+
+.MediumSizeTxtForDrone{
+    font-size: 1.57VW;  /* 30px */
+    font-family:Avenir-LT-Std-85-Heavy;
+    
+}
+
+.BigTxtForDrone{
+    font-size: 4.7vw; /* 90px */
+    font-family:Avenir-LT-Std-85-Heavy;
+}
+
+.SmallTxtForDrone1{
+    font-size: 0.9vw;/* 17px */
+    font-family:AvenirLightSans-serif;
+}
+.SmallTxtForDrone2{
+    font-size:0.9vw;/* 17px */
+    font-family:AvenirLightSans-serif;
+}
+
+.ButtonForBigAdDrone{
+    display: inline-block;
+    border-radius: 25px;
+    width: 8.5vw;/* 165px */
+    height: 2.6vw;/* 50px */
+    border: 0.1vw solid #751FFF;
+    background-color: #751FFF;
+    text-align: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    color: #ffffff;
+    margin-top: 1.05vw; /* 20px  */
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+.ButtonForBigAdDrone:hover{
+background-color: #04aa6d00;
+color: #751FFF;
+}
+
+
+/* ////////////////////////////////////////
+//////////////////////////////////////////// */
+
+/* ბრენდის ნაწილი */
+
+.BrandsContainer{
+    width: 95vw;
+    height: 18vw;/* 350px */
+    margin: auto;
+    text-align: center;
+    background-color: #ffffff;
+    margin-bottom: 1.57VW; /* 30 px */
+}
+
+.OdeToSleep{
+    font-size: 1.57VW; /* 30 px */
+    font-family:Avenir-LT-Std-85-Heavy;
+    margin-top: 0.57vw;/* 10 px */
+   
+}
+
+.ForBrandsBrandTXt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 5vw;/* 100px */
+    
+    
+    
+}
+
+.GridForBrands{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    background-color: rgba(102, 51, 153, 0);
+    height: 5.3vw;/* 100 px */
+    width: 80vw;
+    margin: auto;
+    margin-top: 0.57vw;/* 10 px */
+    align-items: end;
+}
+
+/* /////////////
+
+///////// */
+
+/* ბრენდების  */
+
+.ZODIAC,.ZORO,.PJK,.GXL,.HORIZON{
+    border: 0.01vw solid rgb(202, 202, 202);
+}
+
+/* ////////////////////////////////////////////////
+                   newsletter
+//////////////////////////////////////////////// */
+
+.SearchContainer{
+    width: 95vw;
+    height: 18.25vw;/* 350px */
+    margin: auto;
+    background-color: #751FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 2.5vw;/* 70 px */
+}
+.SearchTxtContainer{
+    width: 45vw;
+    height: 5.2vw;/* 100px */
+    background-color: rgba(26, 26, 2, 0);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    margin-bottom: 0.57vw;/* 10 px */
+    
+    
+}
+.MainTxtForNewsLetter{
+    font-size:1.57VW; /* 30 px */
+    font-family:Avenir-LT-Std-85-Heavy;
+}
+.MinnorTxtForNewsLetter{
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    margin-top: 1.04vw;/* 19px */
+}
+.EmailContainer{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 0.57vw;/* 10 px */
+    color: white;
+    
+    
+    
+}
+.TxtOnTopOfEmail{
+    display: flex;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    
+}
+.EmanuelSanchez{
+    margin-bottom: 1.05vw; /* 20px  */
+}
+
+.EmaliInput{
+    width: 31vw;
+    height: 2.4vw;/* 45px */
+    background-color: rgba(121, 21, 21, 0);
+    border:1px solid #fcfcfc ;
+    border-radius: 25px;
+    font-family:AvenirLightSans-serif;
+    font-size: 1.05vw;/* 20px */
+    padding-left: 0.57vw;/* 10 px */
+    padding-right:0.57vw;/* 10 px */
+    color: white;
+
+}
+.EmaliInput:hover{
+    background-color: #470da5;
+}
+
+
+
+.ButtonForEmail{
+    display: inline-block;
+    border-radius: 25px;
+    width: 10vw;/* არ ქონდა პიქსელი */
+    height: 2.34vw;/* 45px */
+    border: 2px solid #000000;
+    background-color: #000000;
+    text-align: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    color: #ffffff;
+    margin-left: 1.05vw; /* 20px  */
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+
+.ButtonForEmail:hover{
+background-color: #04aa6d00;
+color: #000000;
+}
+
+.CheckBoxContanier{
+    height: 1.05vw; /* 20px  */
+    width: 25vw;
+    display: flex;
+    margin-bottom: 4.1vw;/* 85px */
+    margin-left: 0.75vw;/* 15px */
+}
+.CheckBoxCheck{
+    height: 0.75vw;/* 15px */
+    border: 1px solid rgb(14, 1, 1);
+    margin-left: 0.57vw;/* 10 px */
+}
+.NewsLetterTxtForCheckBox{
+    display: inline-block;
+    font-size: 0.9vw;/* 17px */
+    font-family:AvenirLightSans-serif;
+    color: white;
+}
+
+
+/* //////////////////////////////
+              HELP
+///////////////////////////// */
+
+.ContainerForHelp{
+    margin-top: 2.07vw; /* 40px */
+    display: flex;
+    height: 23.45vw;/* 450px */
+    width: 100vw;    
+    margin-right: 0.57vw;/* 10 px */
+    position: relative;
+    margin-top: 2.6vw; /* 50px */
+    /* ეს არის რაშიც დახმარების ცენტრი არის მოთავსებული მისი დივია */
+}
+
+.TextContainerHelp{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    width: 45vw;
+    
+    /* ეს არის ის რაშიც ტექსტის კონტეინერი დევს  */   
+}
+.TextContainerHelpCopy{
+    max-width:20vw;/* 400 px */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: rgba(241, 19, 19, 0);
+    position: absolute;
+    top: 25%;
+    /* ეს არის ტექსტის კონტეინერი */  
+}
+.Picaso{
+   
+    color: white;
+    font-family:Avenir-LT-Std-85-Heavy;
+    font-size: 1.57VW; /* 30 px */;
+    max-width: 16vw;/* 300px */
+    /* ეს არის დიდი ასოებით დაწერილი ტექსტის  */ 
+}
+
+.Donatelo{
+    margin-top: 1.05vw; /* 20px  */
+   font-family:AvenirLightSans-serif;
+   color: white;
+   font-size: 0.9vw;/* 17px */
+   max-width: 20vw;/* 380px */   
+   /* ეს კიდე პატარა ასოებით დაწერილი ტექსტის */  
+}
+
+.BlackLine{
+    rotate: 180deg;
+    
+    
+    /* ეს კიდევ არის ის ხაზი რომლის წყალობითაცდახრილი კუთხე ექმნება ფოტოს */ 
+}
+.ImageDivContainer{
+    overflow: hidden;
+    width: 60vw;
+    height: 23.45vw;/* 600 px */
+    background-image:url(../pictures/BackgroundForHelpCenter.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: 0 0px;/* 50 px */
+    position: relative;
+    /* ეს არის თვით ფოტო რაშიც სდევს და დევს იგი ანუ ბატონი დიდი */
+}
+
+.Button1{
+    display: inline-block;
+    position: absolute;
+    left: 12%;
+    bottom: 25%;
+    border-radius: 1.3vw;/* 25px */
+    width: 9.9vw; /* 190px */
+    height: 2.6vw; /* 50px */
+    border: 0.2vw solid #751FFF;
+    background-color: #FFFFFF;
+    text-align: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+    color: #000000;
+    /* ეს არის ჰელპცენტრის  */
+}
+.Button1:hover {
+  background-color: #751FFF;
+  color: #ffffff;
+  transition: 0.4s;
+}
+
+/* ////////////////////////////////////////////////
+          ჰოვერის ეფექტი ბუტტონზე 
+//////////////////////////////////////////////// */
+.Button1:hover {
+  background-color: #00000000;
+  color: #751FFF;
+  transition: 0.4s;
+}
+.Button2:hover {
+  background-color: #00000000;
+  color: white;
+  transition: 0.4s;
+}
+.Button3:hover {
+  background-color: #00000000;
+  color: white;
+  transition: 0.4s;
+}
+.ViewAllButtonForBestSeller:hover {
+  background-color: #00000000;
+  color: #751FFF;
+  transition: 0.4s;
+ }

@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+body{
+    background-color: #e8e8e8;
+    width: 100vw;
+    height: 100vh;  
+}
+@font-face {
+    font-family:AvenirLightSans-serif;
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot");
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.svg#Avenir LT Pro 35 Light")format("svg");
+    /* ლაითი ვერსია */
+}
+@font-face {
+    font-family:"Avenir-LT-Std-85-Heavy";
+    src: url(../fonts/Avenir\ LT\ Std\ 85\ Heavy.otf) format(truetype);
+    /* ჰევი ვერსია */
+}
+
+.hd2{
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    height: 77px;
+    justify-content: space-between;
+}
+
+
+/* //////////////////////////////////////////
+           შოპის ლისტის ადგილი
+////////////////////////////////////////// */
+
+/* შოპის ნაწილები */
+
+
+.DropDownAudio{
+    height: 2.2vw;/* 42px */
+    display: flex;
+    justify-content: flex-start;
+    margin-left:5px;  
+    position: relative;
+    cursor: pointer;
+}
+
+.DSPForAudio{
+    margin:0.5vw 0vw 0.5vw 1vw;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw; /* 14px */
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+ 
+.DropDownAudio:hover .ContainerForAudiosThings{
+    display: block;
+}
+
+
+.ContainerForAudiosThings{
+    position: absolute;
+    display: none;
+    top:100%;
+    margin-top: 0.1vw;
+    width: 5vw;
+    height: 2.5vw;
+    background-color: rgb(255, 255, 255);
+    z-index: 2;
+}
+.DropDownUl{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25vw;
+    width: 5vw;
+    
+}
+
+.Zizi{
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw;
+    color: black;
+}
+
+/* //////////////////////////////////////////
+            პირველი დიდი ფოტო
+////////////////////////////////////////// */
+
+
+
+.MD1{
+    background-image: url(../pictures/xand.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 31.5vw; /* 605px */
+    width: 100vw;
+    position: relative;
+    
+    /* ეს არის ტელეფონის ფოტო რაზეც არის მაგის პირველი დივი */
+}
+.BestPrices{
+    display: inline-block;
+    background-color: #D72D2D;
+    color: white;
+    height: 1.3vw; /* 24px */
+    width: 6.1vw; /* 117px */
+    font-family:AvenirLightSans-serif;
+    font-size: 1.045vw; /* 20px  */
+    text-align: center;
+    /* ეს არის საუკეთესო ფასების დივის */
+}
+    
+.MP1D{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 26.1vw; /* 500px */
+    height: 20vw;
+    margin-bottom: 20px;
+    position: absolute;
+    left: 13%;
+    top: 20%;
+    /* ეს არის გასაოცარი ფასების დივი */
+}
+
+    
+.MP2D{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 18vw; /* 350px */
+    background-color: rgba(255, 0, 0, 0);
+    position: absolute;
+    left: 13%;
+    bottom: 32%;
+    /* ეს არის მეტი აიღეთ ნაკლების დივი სხვა ზომები იყო ამიტომ ცალკე დივში ჩაისვა  */
+}
+
+
+.SP1P1{
+  font-size: 3.13vw; /* 60px  */
+  font-family:Avenir-LT-Std-85-Heavy;
+  /* ეს არის გასაოცარი ფასების p ს ადგილი  */
+}
+.SP1P2{
+  font-size: 1.045vw; /* 20px  */
+  font-family:AvenirLightSans-serif;
+  /* ეს არის მეტი აიღეთ კონკრეტულ ბრნედებზე თუ რაღაცის p ს ადგილი */
+} 
+.Button13{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1.3vw; /* 25px */
+    width: 10.43vw; /* 200px */
+    height: 2.59vw; /* 50px */
+    border: 2px solid #751FFF;
+    background-color: #751FFF;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px  */
+    color: white;
+    cursor: pointer;
+    /* shop now ს ღილაკი  */
+}
+
+/*//////////////////////////////
+       shop by category
+////////////////////////////*/
+
+.ContainerforShopByCategory{
+    background-color: white;
+    text-align: center;
+    margin: auto;
+    width: 95vw;
+    height: 55vw;
+    position: relative;
+
+
+}
+
+.ShopByCategoryH2{
+    position: absolute;
+    background-color: rgba(255, 0, 0, 0);
+    left: 42%;
+    top: 5%;
+    height: 5vw;
+    width: 15vw;
+    font-size: 1.57VW; /* 30px */
+    font-family:Avenir-LT-Std-85-Heavy;
+
+}
+
+.THISISTHEREALCONTAINER{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    width: 95vw;
+    height: 53vw;
+
+}
+
+
+.GridForShopByCategory{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    gap: 2.1vw;/* 40px */
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(2,1fr);
+}
+.Circlecard{
+    width: 16vw;/* 300px */
+    height: 18.5vw;/* 350px */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    /* 300px */
+}
+
+.imgcontainerCategory{
+    width: 16vw;/* 300px */
+    height: 16vw;/* 300px */
+    border-radius: 85%;
+    background-color: rgb(219, 218, 218);
+    overflow: hidden;
+}
+.CircleImg{
+    width: 100%;
+    scale: 0.85;
+    border-radius: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.CircleImgSpecial{
+    width: 100%;
+    scale: 1;
+    border-radius: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.Circlecard:hover .CircleImgSpecial{
+    transform: scale(1.05);
+}
+
+.Circlecard:hover .CircleImg{
+    transform: scale(1.03);
+}
+.CategoriesTxt{
+    margin-top: 0.5vw;
+    font-family:Avenir-LT-Std-85-Heavy;
+    font-size:1.05vw ;/* 20px */
+    
+
+}

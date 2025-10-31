@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+body{
+    background-color: #dee0e0;
+    height: 2000px;
+}
+@font-face {
+    font-family:AvenirLightSans-serif;
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot");
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.svg#Avenir LT Pro 35 Light")format("svg");
+    /* ლაითი ვერსია */
+}
+@font-face {
+    font-family:"Avenir-LT-Std-85-Heavy";
+    src: url(../fonts/Avenir\ LT\ Std\ 85\ Heavy.otf) format(truetype);
+    /* ჰევი ვერსია */
+}
+
+/*/////////////////////////////////////
+      მთავარი დიდი ტექსტის ადგილი
+////////////////////////////////////*/
+
+.ContainerForAllTxt{
+    width: 95vw;
+    height: 1200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.LineAndMainTopTxt{
+    height: 250px;
+    width: 85VW;
+    background-color: rgba(150, 30, 30, 0);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.616);
+    display: flex;
+    
+    justify-content: center;
+    text-align: center;
+     margin-top: 20px;
+    
+
+}
+
+.ContainerForShippingPolicy{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 1000px;
+    width: 75VW;
+    
+    
+    background-color: rgba(177, 18, 18, 0);
+}
+
+.ContainerForReturn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 127px;
+    width: 75VW;
+    
+}
+
+
+/*///////////////////////////////////
+       ტექსტების ნაწილი 
+//////////////////////////////////*/
+
+.StubbornChild{
+    display: flex;
+    font-size: 2.65vw;
+    font-family:Avenir-LT-Std-85-Heavy;
+    margin-top: 50px;
+    
+    
+}
+.H2OfCustomerCare{
+    display: flex;
+    font-size: 1.55vw;
+    font-family:Avenir-LT-Std-85-Heavy;
+    margin-bottom: 50px;
+    margin-top: 100px;
+    
+}
+.H2OfCExchange{
+    display: flex;
+    font-size: 30px;
+    font-family:Avenir-LT-Std-85-Heavy;
+    margin-bottom: 50px;
+    margin-top: 130px;
+    
+}
+.BottomTxtOfExchange,.BottomTxtOfShipping{
+    display: flex;
+    max-width: 650px;
+    font-family:AvenirLightSans-serif;
+    font-size: 17px;
+    text-align: center;
+}
+.TopTxtOfExchange,.TopTxtOfShipping{
+    display: flex;
+    max-width: 650px;
+    margin-bottom: 20px;
+    font-family:AvenirLightSans-serif;
+    font-size: 17px;
+    text-align: center;
+}

@@ -1,0 +1,510 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+body{
+    background-color: #e8e8e8;
+    width: 100vw;
+    height: 100vh;
+}
+
+
+
+
+
+
+
+@font-face {
+    font-family:AvenirLightSans-serif;
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot");
+    src: url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/e5f78b4fb90a80a32be156470cbfead1.svg#Avenir LT Pro 35 Light")format("svg");
+    /* ლაითი ვერსია */
+}
+@font-face {
+    font-family:"Avenir-LT-Std-85-Heavy";
+    src: url(../fonts/Avenir\ LT\ Std\ 85\ Heavy.otf) format(truetype);
+    /* ჰევი ვერსია */
+}
+
+.hd2{
+    display: flex;
+    background-color: rgb(209, 32, 32);
+    height: 3.8vw; /* 77px */
+    justify-content: space-between;
+
+   
+
+}
+
+
+/*///////////////////////////////////
+      ჰედერის მთლიანი ზედა ნაწილი
+/////////////////////////////////// */
+
+header{
+    width: 100vw;
+    background-color: rgba(150, 150, 150, 0.445);
+    height: 10vw; /* 191px */
+}
+
+/*/////////////
+     შავი
+////////////*/
+
+.BlackTop{
+    width: 100vw;
+    height: 3.7vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(0, 0, 0);
+     
+    /* ეს არის მთლიანი შავი ნაწილის დივი */
+}
+
+
+/*////////////////////////
+    მარცხენა მხარე
+/////////////////////////*/
+
+
+.ShippingBox{
+    display: flex;
+    margin-top: 0.25vw;
+    margin-left: 2vw;
+    width: 1vw;
+    height: 1vw;
+    
+/* ეს არის შავი ნაწილის მარცხენა დივი ანუ სადაც box ია */
+}
+
+.FreeShipingsDiv{
+    width: 18vw;
+    height:1.85vw;
+    margin-top: 0.5vw;
+    display: flex;
+    color: white;
+    background-color: rgb(0, 0, 0);
+
+    /* ეს არის თვითონი ტექტსის დივი და ბოქსი რაშიც */
+
+}
+
+.TxtOfBoxTop{
+    margin-top: 0.35vw;
+    margin-left: 0.7vw;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw; /* 14px */
+
+    /* ეს კიდე ტექტსის პ=ს კლასი */
+
+}
+
+/*/////////////////
+  მარჯვენა მხარე
+/////////////////*/
+
+.AboutDiv{
+    width: 24vw;
+    height:1.85vw;
+    margin-top: 0.5vw;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw;
+    background-color: rgb(0, 0, 0);
+}
+
+.AboutUl{
+    display: flex;
+    gap: 1.65vw;
+}
+.AboutLiCall{
+    margin-right: 0.5vw;
+}
+
+.ContainerForListLink{
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw;
+   color: white;
+   text-decoration: underline;
+}
+
+
+/*////////////////////
+     თეთრი
+/////////////////// */
+
+.WhiteBottom{
+    width: 100vw;
+    height: 4.25vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fdfdfd;
+}
+
+
+.TxtOnTheLeftWhite{
+    height: 3.125vw;
+    width: 10vw;
+    margin-left: 1vw;
+    font-size: 2vw; /* 40px  */
+    font-family:Avenir-LT-Std-85-Heavy;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 0, 0, 0);
+}
+
+.ContainerOFrightSide{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 3.125vw;
+    width: 20vw;
+    background-color: rgba(253, 253, 253, 0);
+}
+
+.WhitBottomUl{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3vw;
+}
+
+.LogINofWhite{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.85vw;
+    margin-left: 0.15vw;
+}
+
+/*/////////
+   svgs
+/////////*/
+
+.SearchSvg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.3vw;
+    height: 1.3vw;
+    margin-right: 0.2vw;
+}
+.Profile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.2vw;
+    height: 1.2vw;
+    margin-left: 1vw;
+}
+
+
+.Cart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.2vw;
+    height: 2.2vw;
+    margin-left: 1vw;
+    margin-top: 0.3vw;
+}
+
+
+.Heart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1vw;
+    height: 1vw;
+    margin-left: 1vw;
+    margin-top: 0.3vw;
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* //////////////////////////////////////////
+////////////////////////////////////////// */
+
+/* შოპის ნაწილები */
+.Shop{
+    height: 2.2vw;/* 42px */
+    display: flex;
+    justify-content: flex-start;
+    margin-left:5px; 
+    /* შოპის ტექნიკა სპიკერები მაგ ლისტის არის  */
+}
+.DSP{
+    margin:0.5vw 0vw 0.5vw 1vw;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw; /* 14px */
+    color: rgb(0, 0, 0);
+}
+.DSP5{
+     margin:0.5vw 0vw 0.5vw 1vw;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw; /* 14px */
+    color: black;
+}
+/* //////////////////////////////////////////
+////////////////////////////////////////// */
+
+/* footeri */
+ /* ამის ქვემოთა ოთხი განსაკუთრებულად ჯიუტი იყო შედეგიც აგერააა */
+
+.LinkPhotosFooter1{
+    width: 1.5vw;
+    height: 1.5vw;
+    margin-right: 0.1vw;
+    background-color: rgba(255, 0, 0, 0);
+    background-image: url(../pictures/LogosOFfooterLinkTypes/F.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer; 
+}
+.LinkPhotosFooter2{
+    width: 1.5vw;
+    height: 1.5vw;
+     margin-right: 0.1vw;
+    background-color: rgba(255, 0, 0, 0);
+    background-image: url(../pictures/LogosOFfooterLinkTypes/I.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    cursor: pointer;
+}
+
+.LinkPhotosFooter3{
+    width: 1.6vw;
+    height: 1.6vw;
+     margin-right: 0.1vw;
+    background-color: rgba(255, 0, 0, 0);
+    background-image: url(../pictures/LogosOFfooterLinkTypes/t.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    cursor: pointer;
+}
+
+.LinkPhotosFooter4{
+    width: 1.6vw;
+    height: 1.6vw;
+    
+    background-color: rgba(255, 0, 0, 0);
+    background-image: url(../pictures/LogosOFfooterLinkTypes/y.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    height: 40vw;/* 800px */
+    background-color: white;
+}
+
+.ContainerForLinksOnFooter{
+    display: flex;
+    justify-content:space-around; 
+}
+.Number1{
+    max-width: 20vw;/* 400px */
+    background-color: #ffffff00;
+    display: flex;
+    flex-direction: column;
+    gap: 1.15vw;/* 30px */
+}
+.ContainerForP{
+    margin-top: 5vw;/* 100px */
+    font-family:Avenir-LT-Std-85-Heavy;
+    font-size: 1.05vw;/* 20px */
+}
+.LinksOnFootersUl{
+    display: flex;
+    flex-direction: column;
+    gap: 1.05vw;/* 20px */
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+}
+.LinksOnFootersUl1{
+    display: flex;
+    margin-top: 2.5vw;/* 50px */
+    
+}
+.LinksOnFootersLISVG{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+}
+
+.HoverEffectForFooter1{
+    color: #751FFF;
+}
+.HoverEffectForFooter{
+    color: black;
+}
+.HoverEffectForFooter:hover{
+    color: #751FFF;
+}
+.NonePurpleHover{
+    color: black;
+}
+
+/* ///////////////////////
+////////////////////// */
+
+.SeperatingLineForPeace{
+    margin:5vw 5vw 2.2vw;
+    height: 0.25vw;
+    border-top: 1px solid rgba(128, 128, 128, 0.411);
+}
+
+/* ////////////////////////////
+/////////////////////////// */
+
+.FootersCardListsForPayment{
+    max-width: 100vw;
+    height: 10vw;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+}
+.FootersVisaCardsTxt{
+    
+    font-family:AvenirLightSans-serif;
+    font-size: 0.75vw;/* 14px */
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+}
+.SVGsofFooter{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5vw;
+    height: 5vw;
+    background-color: white;   
+}
+.ImgInsteadOfSVGTest1{
+ background-image: url(../pictures/PayCardPics/Visa\ 1.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest2{
+ background-image: url(../pictures/PayCardPics/brand-mastercard\ 2.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest3{
+ background-image: url(../pictures/PayCardPics/brand-amex\ 3.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+  width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest4{
+ background-image: url(../pictures/PayCardPics/brand-chinaunionpay\ 4.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;   
+  width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest5{
+ background-image: url(../pictures/PayCardPics/brand-jcb\ 5.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;   
+  width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest6{
+ background-image: url(../pictures/PayCardPics/Diners\ 6.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;   
+  width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest7{
+ background-image: url(../pictures/PayCardPics/Discover\ 7.png);
+ background-size: cover;
+ background-position: center;
+ background-color: red;
+background-repeat: no-repeat;   
+ width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+.ImgInsteadOfSVGTest8{
+ background-image: url(../pictures/PayCardPics/PayPal\ 8.png);
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;   
+  width: 3.1vw;  /* 55px */
+ height: 2.1vw; /* 38px */
+}
+
+.CenteredForme{
+    display: flex;
+    height: 2.5vw;/* 50px */
+    align-items: center;
+    justify-content: center;
+    font-family:AvenirLightSans-serif;
+    font-size: 0.9vw;/* 17px */
+}
+.EndLine{
+    height: 3vw;
+    background-color: white;
+}
+
+/* ///////////////////////////////////////////////////
+////////////////////////////////////////////////// */
+
+.SpecialSituation{
+    display: flex;
+    
+}
